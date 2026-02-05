@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>About Us | VH Construction</title>
+  <meta name="description" content="Learn about VH Construction — our mission, values, team, and certifications. Trusted construction experts across Ghana." />
+  <meta name="author" content="VH Construction" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <nav class="navbar">
+    <div class="logo">VH Construction</div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a class="active" href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a class="btn-nav" href="contact.html">Contact</a></li>
+    </ul>
+
+    <!-- Dark Mode Toggle -->
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+
+    <div class="menu-icon" id="menuToggle">&#9776;</div>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="about-hero reveal">
+  <div class="hero-content">
+    <h1>Building Trust. Creating Landmarks.</h1>
+    <p>
+       VH Construction delivers durable, innovative,
+      and high-quality construction solutions across Ghana and beyond.
+    </p>
+  </div>
+</section>
+
+<!-- ================= WHO WE ARE ================= -->
+<section class="about-section section reveal">
+  <div class="section-intro">
+    <h2>Who We Are</h2>
+    <p>
+      With decades of experience, VH Construction has earned
+      a reputation for excellence, safety, and reliability.
+    </p>
+  </div>
+
+  <div class="services-grid about-cards">
+    <div class="service-card">
+      <h3>Our Mission</h3>
+      <p>
+        To deliver world-class construction projects that exceed client
+        expectations through quality workmanship and innovation.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <h3>Our Vision</h3>
+      <p>
+        To become a leading construction company known for iconic
+        structures, sustainability, and long-term value.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <h3>Our Values</h3>
+      <p>
+        Integrity, safety, professionalism, teamwork,
+        and excellence in every project.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <h3>Why Choose Us</h3>
+      <p>
+        Experienced professionals, modern equipment,
+        transparent processes, and on-time delivery.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="about-stats section reveal">
+  <div class="services-grid">
+    <div class="why-item">
+      <h2 class="counter" data-target="25">0</h2>
+      <p>Years of Experience</p>
+    </div>
+
+    <div class="why-item">
+      <h2 class="counter" data-target="180">0</h2>
+      <p>Projects Completed</p>
+    </div>
+
+    <div class="why-item">
+      <h2 class="counter" data-target="120">0</h2>
+      <p>Happy Clients</p>
+    </div>
+
+    <div class="why-item">
+      <h2 class="counter" data-target="15">0</h2>
+      <p>Industry Awards</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section class="team section reveal">
+  <div class="section-intro">
+    <h2>Meet Our Team</h2>
+    <p>Experienced professionals driving every project forward.</p>
+  </div>
+
+  <div class="services-grid team-grid">
+    <div class="team-card"
+      data-name="Kwame Mensah"
+      data-role="Managing Director"
+      data-bio="Kwame brings over 25 years of leadership experience delivering complex construction projects across Ghana.">
+      <img src="professional_photo_1.png" alt="Kwame Mensah" loading="lazy" width="300" height="300">
+      <h3>Kwame Mensah</h3>
+      <span>Managing Director</span>
+    </div>
+
+    <div class="team-card"
+      data-name="Akosua Boateng"
+      data-role="Project Manager"
+      data-bio="Akosua oversees project planning, budgeting, and execution ensuring quality and timely delivery.">
+      <img src="professional_photo_2.png" alt="Akosua Boateng" loading="lazy" width="300" height="300">
+      <h3>Akosua Boateng</h3>
+      <span>Project Manager</span>
+    </div>
+
+    <div class="team-card"
+      data-name="Daniel Owusu"
+      data-role="Site Engineer"
+      data-bio="Daniel manages on-site operations, safety compliance, and structural execution.">
+      <img src="professional_photo_2.png" alt="Daniel Owusu" loading="lazy" width="300" height="300">
+      <h3>Daniel Owusu</h3>
+      <span>Site Engineer</span>
+    </div>
+
+    <div class="team-card"
+      data-name="Linda Asare"
+      data-role="Lead Architect"
+      data-bio="Linda leads architectural design, innovation, and sustainability across all projects.">
+      <img src="mr.jpeg" alt="Linda Asare" loading="lazy" width="300" height="300">
+      <h3>Linda Asare</h3>
+      <span>Lead Architect</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEAM MODAL ================= -->
+<div class="team-modal" id="teamModal" aria-hidden="true">
+  <div class="modal-content">
+    <span class="close-modal" aria-label="Close modal">&times;</span>
+    <h3 id="modalName"></h3>
+    <h4 id="modalRole"></h4>
+    <p id="modalBio"></p>
+  </div>
+</div>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section class="certifications section reveal">
+  <h2>Certifications & Partners</h2>
+
+  <div class="cert-grid">
+    <img src="cert (2).png" alt="ISO Certification" loading="lazy">
+    <img src="cert (1).jpg" alt="Engineering Council" loading="lazy">
+    <img src="cert (1).webp" alt="Safety Authority" loading="lazy">
+    <img src="cert (1).png" alt="Construction Partner" loading="lazy">
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="about-hero">
+  <h2>Ready to Build With Confidence? <br> Let’s bring your construction vision to life.</h2>
+  <br><br>
+  
+  <a href="contact.html" class="btn primary">Get in Touch</a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-content">
+    <div>
+      <h3>VH Construction</h3>
+      <p>Building excellence, one project at a time.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>Email: info@vhconstruction.com</p>
+      <p>Phone: +233 000 000 000</p>
+    </div>
+  </div>
+
+  <p>&copy; 2025 VH Construction. All rights reserved.</p>
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="script.js" ></script>
+
+</body>
+</html>

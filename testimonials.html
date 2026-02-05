@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client Testimonials | VH Construction</title>
+  <meta name="description" content="Read verified client testimonials about VH Construction’s quality, professionalism, and reliable project delivery." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    .sentiment-cards {
+      margin: 2rem 0;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .sentiment-card {
+      background: var(--color-secondary);
+      color: var(--color-primary);
+      padding: 1.5rem;
+      border-radius: 8px;
+      flex: 1 1 200px;
+      text-align: center;
+    }
+    .sentiment-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .sentiment-card p {
+      font-size: 1rem;
+      color: var(--color-text);
+    }
+    .dark-mode .sentiment-card {
+      background: var(--color-secondary-dark);
+      color: var(--color-primary-light);
+    }
+
+    .dark-mode .sentiment-summary h2,
+    .dark-mode .sentiment-summary p {
+      color: var(--color-primary-light);
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <nav class="navbar">
+    <div class="logo">VH Construction</div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a class="active" href="testimonials.html">Testimonials</a></li>
+      <li><a class="btn-nav" href="contact.html">Get a Quote</a></li>
+    </ul>
+
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    <div class="menu-icon" id="menuToggle">&#9776;</div>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="about-hero reveal"
+  style="background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url('projects\ \(2\).jpg') center/cover no-repeat;">
+  <div class="hero-content">
+    <h1>What Our Clients Say</h1>
+    <p>Real feedback from homeowners, developers, and business owners who trust VH Construction.</p>
+  </div>
+</section>
+
+<!-- ================= AI SENTIMENT SUMMARY ================= -->
+<section class="sentiment-summary reveal">
+  <h2>Client Sentiment Overview</h2>
+  <p class="section-intro">
+    Based on recent client feedback and satisfaction metrics.
+  </p>
+
+  <div class="sentiment-cards">
+    <div class="sentiment-card">
+      <h3>😊 96%</h3>
+      <p>Positive Experience</p>
+    </div>
+    <div class="sentiment-card">
+      <h3>⏱ 94%</h3>
+      <p>On-Time Delivery</p>
+    </div>
+    <div class="sentiment-card">
+      <h3>🔧 98%</h3>
+      <p>Workmanship Quality</p>
+    </div>
+    <div class="sentiment-card">
+      <h3>💬 95%</h3>
+      <p>Clear Communication</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="testimonials section reveal">
+  <div class="section-intro">
+    <h2>Client Reviews</h2>
+    <p>Swipe on mobile • Click to read full story • Auto-rotates every 3 seconds</p>
+  </div>
+
+  <!-- Slider wrapper (for swipe support) -->
+  <div class="testimonial-slider">
+
+    <div class="testimonial-card"
+      data-name="Jane D."
+      data-role="Homeowner"
+      data-story="VH Construction handled our full home renovation with professionalism, transparency, and incredible craftsmanship. The project finished ahead of schedule and exceeded expectations."
+      data-video="videos/jane.mp4">
+      <img src="professional_photo_1.png" alt="Jane D." loading="lazy">
+      <p>“VH Construction exceeded our expectations from start to finish.”</p>
+      <div class="testimonial-rating">
+        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+      </div>
+      <h4>Jane D.</h4>
+      <span>Homeowner</span>
+    </div>
+
+    <div class="testimonial-card"
+      data-name="Kwame A."
+      data-role="Commercial Client"
+      data-story="The VH Construction team managed our commercial build flawlessly. Communication was clear, budgeting was accurate, and delivery was on time."
+      data-video="videos/kwame.mp4">
+      <img src="images/clients/kwame.jpg" alt="Kwame A." loading="lazy">
+      <p>“Their attention to detail and project management skills are top-notch.”</p>
+      <div class="testimonial-rating">
+        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+      </div>
+      <h4>Kwame A.</h4>
+      <span>Commercial Client</span>
+    </div>
+
+    <div class="testimonial-card"
+      data-name="Linda M."
+      data-role="Property Developer"
+      data-story="I've worked with many contractors, and VH Construction stands out for reliability, skill, and attention to detail."
+      data-video="">
+      <img src="images/clients/linda.jpg" alt="Linda M." loading="lazy">
+      <p>“Reliable, skilled, and easy to work with.”</p>
+      <div class="testimonial-rating">
+        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+      </div>
+      <h4>Linda M.</h4>
+      <span>Property Developer</span>
+    </div>
+
+    <div class="testimonial-card"
+      data-name="Michael R."
+      data-role="Business Owner"
+      data-story="From planning to execution, everything was smooth and professional. I would gladly work with VH Construction again."
+      data-video="">
+      <img src="images/clients/michael.jpg" alt="Michael R." loading="lazy">
+      <p>“Exceptional workmanship and communication throughout.”</p>
+      <div class="testimonial-rating">
+        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+      </div>
+      <h4>Michael R.</h4>
+      <span>Business Owner</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= VIDEO TESTIMONIAL MODAL ================= -->
+<div class="team-modal" id="testimonialModal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+
+    <img id="modalClientImage" alt="Client photo" loading="lazy">
+    <h3 id="modalClientName"></h3>
+    <h4 id="modalClientRole"></h4>
+    <p id="modalClientStory"></p>
+
+    <video id="modalClientVideo" controls playsinline></video>
+  </div>
+</div>
+
+<!-- ================= CLIENT LOGOS ================= -->
+<section class="client-logos reveal">
+  <h2>Trusted By</h2>
+
+  <div class="logos-track">
+    <img src="images/logos/logo1.png" alt="Client logo" loading="lazy">
+    <img src="images/logos/logo2.png" alt="Client logo" loading="lazy">
+    <img src="images/logos/logo3.png" alt="Client logo" loading="lazy">
+    <img src="images/logos/logo4.png" alt="Client logo" loading="lazy">
+    <img src="images/logos/logo5.png" alt="Client logo" loading="lazy">
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta reveal">
+  <h2>Join Our Satisfied Clients</h2>
+  <p>Let’s discuss your project and deliver results you’ll be proud of.</p>
+  <a href="contact.html" class="btn primary">Request a Quote</a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-content">
+    <div>
+      <h3>VH Construction</h3>
+      <p>Building trust through quality and reliability.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>Email: info@vhconstruction.com</p>
+      <p>Phone: +233 000 000 000</p>
+    </div>
+  </div>
+
+  <p>&copy; 2026 VH Construction. All rights reserved.</p>
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="script.js" defer></script>
+<script src="testimonials.js" defer></script>
+
+</body>
+</html>

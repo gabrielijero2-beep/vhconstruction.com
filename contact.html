@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Contact Us | VH Construction</title>
+  <meta
+    name="description"
+    content="Contact VH Construction for residential and commercial construction services. Request a quote or schedule a consultation today."
+  />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <nav class="navbar">
+    <div class="logo">VH Construction</div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a class="active btn-nav" href="contact.html">Get a Quote</a></li>
+    </ul>
+
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    <div class="menu-icon" id="menuToggle">&#9776;</div>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="about-hero reveal"
+  style="background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url('projects\ \(3\).jpg') center/cover no-repeat;">
+  <div class="hero-content">
+    <h1>Let’s Talk About Your Project</h1>
+    <p>
+      Request a quote, ask questions, or schedule a free consultation with our construction experts.
+    </p>
+  </div>
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="section contact reveal">
+  <div class="section-intro">
+    <h2>Get in Touch</h2>
+    <p>We typically respond within 24 hours. Your project starts with a conversation.</p>
+  </div>
+
+  <div class="services-grid">
+
+    <!-- CONTACT FORM -->
+    <div class="service-card">
+      <form id="contactForm" novalidate>
+
+        <input type="text" name="name" placeholder="Full Name" required />
+
+        <input type="email" name="email" placeholder="Email Address" required />
+
+        <input type="tel" name="phone" placeholder="Phone Number (optional)" />
+
+        <select name="service">
+          <option value="">Select Service</option>
+          <option>Residential Construction</option>
+          <option>Commercial Construction</option>
+          <option>Renovation & Remodeling</option>
+          <option>Project Management</option>
+        </select>
+
+        <textarea
+          name="message"
+          rows="5"
+          placeholder="Tell us about your project"
+          required
+        ></textarea>
+
+        <button type="submit" class="btn primary">
+          Send Message
+        </button>
+      </form>
+
+      <div class="form-success" id="formSuccess">
+        <div class="checkmark">✓</div>
+        <h3>Message Sent!</h3>
+        <p>Thanks for contacting BuildRight. We’ll get back to you shortly.</p>
+      </div>
+
+    </div>
+
+    <!-- CONTACT INFO -->
+    <div class="service-card">
+      <h3>Contact Information</h3>
+      <p>📍 Accra, Ghana</p>
+      <p>📞 +233 000 000 000</p>
+      <p>📧 info@buildright.com</p>
+
+      <hr style="margin:1.5rem 0;" />
+
+      <h4>Business Hours</h4>
+      <p>Monday – Friday: 8:00 AM – 6:00 PM</p>
+      <p>Saturday: 9:00 AM – 2:00 PM</p>
+
+      <hr style="margin:1.5rem 0;" />
+
+      <p><strong>Why Contact Us?</strong></p>
+      <ul style="text-align:left; margin-top:0.5rem; color:var(--gray);">
+        <li>✔ Free consultation</li>
+        <li>✔ Transparent pricing</li>
+        <li>✔ Licensed & experienced team</li>
+        <li>✔ On-time project delivery</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= MAP ================= -->
+<section class="map-embed reveal">
+  <iframe
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.4520452045204!2d-0.216667!3d5.55!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1">
+  </iframe>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta reveal">
+  <h2>Prefer Instant Chat?</h2>
+  <p>Message us directly on WhatsApp for quick responses.</p>
+  <a
+    href="https://wa.me/233000000000"
+    target="_blank"
+    class="btn secondary">
+    Chat on WhatsApp
+  </a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-content">
+    <div>
+      <h3>VH Construction</h3>
+      <p>Quality construction you can trust.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>📞 +233 000 000 000</p>
+      <p>📧 info@vhconstruction.com</p>
+    </div>
+  </div>
+
+  <p>&copy; 2026 VH Construction. All rights reserved.</p>
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="script.js" defer></script>
+
+</body>
+</html>

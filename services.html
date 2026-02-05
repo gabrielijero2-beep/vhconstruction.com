@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services | VH Construction</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <nav class="navbar">
+    <div class="logo">VH Construction</div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="active" href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a class="btn-nav" href="contact.html">Contact</a></li>
+    </ul>
+
+    <!-- Dark Mode -->
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+
+    <div class="menu-icon" id="menuToggle">&#9776;</div>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="services-hero reveal">
+  <img src="vh_cons (1).png" alt="vhconstruction Logo" class="hero-logo" loading="eager">
+
+  <div class="services-content">
+    <h1>Our Construction Services</h1>
+    <p>
+      Expert planning, skilled execution, and reliable delivery
+      across every construction project.
+    </p>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services-section reveal">
+  <div class="section-intro">
+    <h2>What We Do Best</h2>
+    <p>End-to-end construction solutions built on quality and trust.</p>
+  </div>
+
+  <div class="services-grid">
+    <!-- Service Card -->
+    <div class="service-card service-hover"
+      data-title="Residential Construction"
+      data-description="Custom homes, estates, and residential developments built with precision and durability."
+      data-details="We deliver modern homes, luxury finishes, and functional spaces tailored to your lifestyle.">
+
+      <div class="service-icon">🏠</div>
+      <h3>Residential Construction</h3>
+      <p>Custom homes & housing estates</p>
+    </div>
+
+    <div class="service-card service-hover"
+      data-title="Commercial Construction"
+      data-description="High-performance commercial buildings designed for scale and efficiency."
+      data-details="Offices, retail spaces, hotels, and industrial facilities delivered on schedule.">
+
+      <div class="service-icon">🏢</div>
+      <h3>Commercial Construction</h3>
+      <p>Offices, malls & facilities</p>
+    </div>
+
+    <div class="service-card service-hover"
+      data-title="Renovations & Remodeling"
+      data-description="Modern upgrades that improve function, safety, and value."
+      data-details="Interior remodeling, structural upgrades, and modern finishes.">
+
+      <div class="service-icon">🔧</div>
+      <h3>Renovations</h3>
+      <p>Modern upgrades & remodeling</p>
+    </div>
+
+    <div class="service-card service-hover"
+      data-title="Project Management"
+      data-description="Complete oversight from planning to delivery."
+      data-details="Budget control, scheduling, contractor coordination, and quality assurance.">
+
+      <div class="service-icon">📋</div>
+      <h3>Project Management</h3>
+      <p>Planning, execution & delivery</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICE MODAL ================= -->
+<div class="team-modal" id="serviceModal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+    <h3 id="serviceTitle"></h3>
+    <p id="serviceDescription"></p>
+    <p id="serviceDetails"></p>
+  </div>
+</div>
+
+<!-- ================= CTA ================= -->
+<section class="cta reveal">
+  <h2>Let’s Build Something Great</h2>
+  <p>Talk to our experts and get your project started today.</p>
+  <a href="contact.html" class="btn primary">Request a Quote</a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-content">
+    <div>
+      <h3>BuildRight</h3>
+      <p>Building excellence, one project at a time.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>Email: info@vhconstruction.com</p>
+      <p>Phone: +233 000 000 000</p>
+    </div>
+  </div>
+
+  <p>&copy; 2025 VH Construction. All rights reserved.</p>
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="script.js" defer></script>
+
+<script>
+/* ===== Service Modal Logic ===== */
+const serviceCards = document.querySelectorAll('.service-card');
+const modal = document.getElementById('serviceModal');
+const title = document.getElementById('serviceTitle');
+const desc = document.getElementById('serviceDescription');
+const details = document.getElementById('serviceDetails');
+const closeBtn = modal.querySelector('.close-modal');
+
+serviceCards.forEach(card => {
+  card.addEventListener('click', () => {
+    title.textContent = card.dataset.title;
+    desc.textContent = card.dataset.description;
+    details.textContent = card.dataset.details;
+    modal.classList.add('show');
+  });
+});
+
+closeBtn.onclick = () => modal.classList.remove('show');
+modal.onclick = e => e.target === modal && modal.classList.remove('show');
+
+document.addEventListener("DOMContentLoaded", () => {
+  const revealElements = document.querySelectorAll(".reveal");
+
+  if (!revealElements.length) return;
+
+  const observer = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("active");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.2 }
+  );
+
+  revealElements.forEach(el => observer.observe(el));
+});
+
+</script>
+
+</body>
+</html>
